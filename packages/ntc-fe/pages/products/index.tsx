@@ -203,7 +203,7 @@ function AsAGiverPage(props) {
           name="description"
           content="Free open-source developer tools by coolcorexix (Nêmô): coolcorexix/claude-grep — search and fork AI coding sessions across Claude Code, OpenCode and Hermes; coolcorexix/mjolnir — macOS window switcher with LLM notifications; Freeze DOM, Ding and React Breadcrumbs."
         />
-        <link rel="canonical" href="https://nemothecollector.dev/products" />
+        <link rel="canonical" href="https://nemothecollector.vercel.app/products" />
         <link rel="icon" href="/favicon.ico" />
         <script
           type="application/ld+json"
